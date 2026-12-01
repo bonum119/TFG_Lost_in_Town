@@ -765,10 +765,10 @@ visibility_layer = 4
 z_index = 1
 
 [node name="TestInteractable" parent="." unique_id=307406117 instance=ExtResource("3_fr1um")]
-position = Vector2(192, 21)
+position = Vector2(146, 10)
 
 [node name="TestDeInteraccion" parent="." unique_id=287485758 instance=ExtResource("3_fr1um")]
-position = Vector2(167, 21)
+position = Vector2(121, 10)
 
 [node name="Background" type="Node2D" parent="." unique_id=1064460212]
 
