@@ -6,58 +6,147 @@
 [node name="Niebla" type="Node2D" unique_id=1632570654]
 script = ExtResource("1_j3tnm")
 
-[node name="NieblaSprite" type="Sprite2D" parent="." unique_id=1508905183]
+[node name="Nieblas1" type="Node2D" parent="." unique_id=1175773520]
+
+[node name="NieblaSprite" type="Sprite2D" parent="Nieblas1" unique_id=1508905183]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(384, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 0, 256, 48)
 
-[node name="NieblaSprite2" type="Sprite2D" parent="." unique_id=1592980084]
+[node name="NieblaSprite2" type="Sprite2D" parent="Nieblas1" unique_id=1592980084]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-384, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 48, 256, 48)
 
-[node name="NieblaSprite3" type="Sprite2D" parent="." unique_id=2051036806]
+[node name="NieblaSprite3" type="Sprite2D" parent="Nieblas1" unique_id=2051036806]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-768, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 96, 256, 48)
 
-[node name="NieblaSprite4" type="Sprite2D" parent="." unique_id=1226590597]
+[node name="NieblaSprite4" type="Sprite2D" parent="Nieblas1" unique_id=1226590597]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-1152, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 144, 256, 48)
 
-[node name="NieblaSprite5" type="Sprite2D" parent="." unique_id=924071881]
+[node name="NieblaSprite5" type="Sprite2D" parent="Nieblas1" unique_id=924071881]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-1536, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 192, 256, 48)
 
-[node name="NieblaSprite6" type="Sprite2D" parent="." unique_id=1076214355]
+[node name="NieblaSprite6" type="Sprite2D" parent="Nieblas1" unique_id=1076214355]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-1920, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 240, 256, 48)
 
-[node name="NieblaSprite7" type="Sprite2D" parent="." unique_id=1185682649]
+[node name="NieblaSprite7" type="Sprite2D" parent="Nieblas1" unique_id=1185682649]
 modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
 z_index = 25
-scale = Vector2(3, 0.5)
+texture_repeat = 2
+position = Vector2(-2304, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 288, 256, 48)
+
+[node name="Nieblas2" type="Node2D" parent="." unique_id=185984161]
+position = Vector2(4224, 0)
+
+[node name="NieblaSprite" type="Sprite2D" parent="Nieblas2" unique_id=1365111862]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(384, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 0, 256, 48)
+
+[node name="NieblaSprite2" type="Sprite2D" parent="Nieblas2" unique_id=1910001964]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-384, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 48, 256, 48)
+
+[node name="NieblaSprite3" type="Sprite2D" parent="Nieblas2" unique_id=1020297904]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-768, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 96, 256, 48)
+
+[node name="NieblaSprite4" type="Sprite2D" parent="Nieblas2" unique_id=62050734]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-1152, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 144, 256, 48)
+
+[node name="NieblaSprite5" type="Sprite2D" parent="Nieblas2" unique_id=709130252]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-1536, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 192, 256, 48)
+
+[node name="NieblaSprite6" type="Sprite2D" parent="Nieblas2" unique_id=436713538]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-1920, 348)
+scale = Vector2(15, 2.5)
+texture = ExtResource("2_v6am7")
+region_enabled = true
+region_rect = Rect2(0, 240, 256, 48)
+
+[node name="NieblaSprite7" type="Sprite2D" parent="Nieblas2" unique_id=2049100476]
+modulate = Color(0.64705884, 0.7137255, 0.8, 0.5019608)
+z_index = 25
+texture_repeat = 2
+position = Vector2(-2304, 348)
+scale = Vector2(15, 2.5)
 texture = ExtResource("2_v6am7")
 region_enabled = true
 region_rect = Rect2(0, 288, 256, 48)
