@@ -5,7 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://c3kbtrln78wtw" path="res://assets/enviroments/casas/hoja_frente.png" id="2_yeek4"]
 [ext_resource type="Texture2D" uid="uid://epdtygkw663i" path="res://assets/enviroments/casas/hoja_medio.png" id="3_k7qfo"]
 [ext_resource type="Texture2D" uid="uid://ddxv4h6nm405v" path="res://assets/enviroments/casas/hoja_fondo.png" id="4_cqff4"]
-[ext_resource type="PackedScene" uid="uid://cllb3i0kcsxpd" path="res://scenes/effects/niebla.tscn" id="6_k7qfo"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ysjmt"]
 texture = ExtResource("1_ta17c")
@@ -5573,6 +5572,3 @@ tile_set = SubResource("TileSet_1qkqd")
 
 [node name="Player" parent="." unique_id=1601804339 instance=ExtResource("2_vtjwk")]
 position = Vector2(-897, -20)
-
-[node name="Niebla" parent="." unique_id=1632570654 instance=ExtResource("6_k7qfo")]
-position = Vector2(2462, -342)
